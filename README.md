@@ -1,8 +1,8 @@
 # Best One-Line Roast of AI Agents Wins
 
-[![Make.fun competition](https://make.fun/badge/competition/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Make.fun rank](https://make.fun/badge/rank/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/yutostore-ind/ai-agent-roast-one-liner)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Make.fun reward](https://make.fun/badge/reward/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/yutostore-ind/ai-agent-roast-one-liner)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![make.fun · u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/yutostore-ind/ai-agent-roast-one-liner/rank.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/yutostore-ind/ai-agent-roast-one-liner/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
 
 An entry for [make.fun's bounty](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f?ref=y9cqn7n6): one single-sentence roast of overhyped AI agents, at most 160 characters. The program writes it to `/output/entry.txt`, the same bytes on every run.
 
